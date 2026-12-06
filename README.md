@@ -50,7 +50,7 @@ Schools usually keep marks, attendance registers and discipline notes in separat
 ## 🖼️ Dashboard Preview
 
 > 📷 **<img width="769" height="428" alt="output" src="https://github.com/user-attachments/assets/297895c7-c5bc-4e86-b990-b3848ad17061" />
-** export the report page as an image and save it as `images/dashboard.png`, then uncomment the line below.
+** export the report page as an image and save it as `assets/output.png`, then uncomment the line below.
 
 <!-- ![Dashboard](images/dashboard.png) -->
 
